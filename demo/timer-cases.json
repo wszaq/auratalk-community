@@ -1,0 +1,30 @@
+[
+  {
+    "text": "Set a timer for five seconds.",
+    "expected_seconds": 5
+  },
+  {
+    "text": "Please set a timer for twenty-one seconds.",
+    "expected_seconds": 21
+  },
+  {
+    "text": "Ustaw minutnik na pięć minut.",
+    "expected_seconds": 300
+  },
+  {
+    "text": "Could you set the timer for two minutes?",
+    "expected_seconds": 120
+  },
+  {
+    "text": "Do not set a timer for five seconds.",
+    "expected_seconds": null
+  },
+  {
+    "text": "Set a timer for five seconds and open another app.",
+    "expected_seconds": null
+  },
+  {
+    "text": "Send a message about the fictional greenhouse.",
+    "expected_seconds": null
+  }
+]
